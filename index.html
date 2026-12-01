@@ -97,6 +97,7 @@ img{max-width:100%;height:auto}
 .project-card h4{padding:20px 24px 8px;font-size:1.15rem;font-weight:700;color:var(--dark)}
 .project-card p{padding:0 24px 16px;font-size:.95rem;color:var(--text-light);flex:1}
 .card-stack{padding:0 24px 16px;font-size:.85rem;font-weight:600;color:var(--primary)}
+.card-action{padding:0 24px 24px}
 
 .skills-columns{display:grid;grid-template-columns:repeat(2,1fr);gap:40px}
 .skill-category h3{font-size:1.25rem;font-weight:700;color:var(--dark);margin-bottom:24px;display:flex;align-items:center;gap:12px}
@@ -115,7 +116,7 @@ img{max-width:100%;height:auto}
 .timeline-content h4{font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:8px}
 .timeline-content p{color:rgba(255,255,255,.6);font-size:.95rem}
 
-.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:60px}
+.contact-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-bottom:60px}
 .contact-card{display:flex;flex-direction:column;align-items:center;padding:32px 24px;background:var(--gray);border-radius:var(--radius);transition:all .3s;text-align:center}
 .contact-card:hover{background:var(--primary);color:#fff;transform:translateY(-4px)}
 .contact-card i{font-size:2rem;color:var(--primary);margin-bottom:12px;transition:color .3s}
@@ -155,6 +156,7 @@ img{max-width:100%;height:auto}
 <li><a href="#accueil">Accueil</a></li>
 <li><a href="#apropos">À propos</a></li>
 <li><a href="#projet-phare">Projet phare</a></li>
+<li><a href="#produits">Mes produits</a></li>
 <li><a href="#projets">Projets</a></li>
 <li><a href="#resultats">Résultats</a></li>
 <li><a href="#competences">Compétences</a></li>
@@ -257,7 +259,30 @@ Je conçois des dashboards, pipelines et solutions data (Power BI, BigQuery, SQL
 </div>
 </section>
 
-<section id="resultats" class="section">
+<section id="produits" class="section">
+<div class="container">
+<h2 class="section-title"><i class="fas fa-shopping-bag"></i> Mes modèles Excel &amp; Google Sheets</h2>
+<p class="section-subtitle">Des outils prêts à l'emploi pour les freelances et les TPE, disponibles sur ma boutique Etsy.</p>
+<div class="projects-grid">
+<div class="project-card">
+<div class="card-top" style="background:#2563eb"></div>
+<h4>💶 Tableau de bord trésorerie</h4>
+<p>Excel et Google Sheets : chiffre d'affaires, charges, TVA, cotisations et trésorerie cumulée pour auto-entrepreneurs et TPE.</p>
+<div class="card-stack">Excel · Google Sheets · 29 €</div>
+<div class="card-action"><a href="https://www.etsy.com/shop/LoeDataStudio" class="btn btn-outline" target="_blank"><i class="fas fa-store"></i> Voir sur Etsy</a></div>
+</div>
+<div class="project-card">
+<div class="card-top" style="background:#10b981"></div>
+<h4>🧹 Kit nettoyage de données</h4>
+<p>Transforme vos exports CSV (ventes, clients) en table propre avec Power Query, avec tableau de bord et rapport qualité.</p>
+<div class="card-stack">Power Query · Excel · 24 €</div>
+<div class="card-action"><a href="https://www.etsy.com/shop/LoeDataStudio" class="btn btn-outline" target="_blank"><i class="fas fa-store"></i> Voir sur Etsy</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="resultats" class="section section-gray">
 <div class="container">
 <h2 class="section-title"><i class="fas fa-chart-bar"></i> Résultats mesurables</h2>
 <p class="section-subtitle">Des chiffres concrets. Pas de jargon. Des impacts business vérifiables.</p>
@@ -272,7 +297,7 @@ Je conçois des dashboards, pipelines et solutions data (Power BI, BigQuery, SQL
 </div>
 </section>
 
-<section id="projets" class="section section-gray">
+<section id="projets" class="section">
 <div class="container">
 <h2 class="section-title"><i class="fas fa-folder-open"></i> Autres projets</h2>
 <div class="projects-grid">
@@ -310,7 +335,7 @@ Je conçois des dashboards, pipelines et solutions data (Power BI, BigQuery, SQL
 </div>
 </section>
 
-<section id="competences" class="section">
+<section id="competences" class="section section-gray">
 <div class="container">
 <h2 class="section-title"><i class="fas fa-cogs"></i> Compétences</h2>
 <div class="skills-columns">
@@ -350,7 +375,7 @@ Je conçois des dashboards, pipelines et solutions data (Power BI, BigQuery, SQL
 <div class="timeline-date">Juin 2025 – Aujourd'hui</div>
 <div class="timeline-content">
 <h4>Consultant Data & Analytics Engineer — Freelance</h4>
-<p>Solutions data B2B : dashboards Power BI, API Cloud, pipelines ETL. Projet phare : Retail Stock Intelligence.</p>
+<p>Solutions data B2B : dashboards Power BI, API Cloud, pipelines ETL. Projet phare : Retail Stock Intelligence. Création de modèles Excel vendus sur Etsy (LoeDataStudio).</p>
 </div>
 </div>
 <div class="timeline-item">
@@ -401,6 +426,7 @@ Je conçois des dashboards, pipelines et solutions data (Power BI, BigQuery, SQL
 <a href="tel:+33765703905" class="contact-card"><i class="fas fa-phone"></i><span>Téléphone</span><strong>07 65 70 39 05</strong></a>
 <a href="https://www.linkedin.com/in/joel-gnali-loe" class="contact-card" target="_blank"><i class="fab fa-linkedin"></i><span>LinkedIn</span><strong>Joël Gnali LOE</strong></a>
 <a href="https://github.com/Loe23" class="contact-card" target="_blank"><i class="fab fa-github"></i><span>GitHub</span><strong>Loe23</strong></a>
+<a href="https://www.etsy.com/shop/LoeDataStudio" class="contact-card" target="_blank"><i class="fas fa-store"></i><span>Boutique</span><strong>LoeDataStudio</strong></a>
 </div>
 <div class="cta-final">
 <p>Vous cherchez un Consultant Data &amp; Analytics Engineer ?</p>
